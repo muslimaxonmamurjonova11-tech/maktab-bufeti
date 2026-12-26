@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maktab bufeti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Maktab bufeti</h1>
+
+    <div class="head">
+      <h2>Mahsulotlar</h2>
+      <span id="clock"></span>
+    </div>
+
+    <div id="products"></div>
+
+    <div class="summary">
+      <p id="discount"></p>
+      <div class="head total">
+        <span>Jami:</span>
+        <span id="total"></span>
+      </div>
+    </div>
+
+    <form id="order-form" novalidate>
+      <input type="text" id="name" placeholder="Ismingiz">
+      <input type="tel" id="phone" placeholder="Telefon: +998 90 123 45 67">
+      <p id="error"></p>
+      <button type="submit" class="order-btn">BUYURTMA BERISH</button>
+    </form>
+
+    <div id="result"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
